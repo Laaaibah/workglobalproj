@@ -4,8 +4,8 @@
   "description": "Astro frontend with animations",
   "type": "module",
   "scripts": {
-    "dev": "node init && astro dev",
-    "build": "node init && astro build",
+    "dev": "astro dev",
+    "build": "astro build",
     "preview": "astro preview",
     "check": "astro check"
   },
